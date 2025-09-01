@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color:#454372;
+}
+
+/* Body Styling */
+body {
+    font-family: "Raleway", 'sans-serif';
+    line-height: 1.6;
+    background-color: #454372;
+    color: #2d2159;
+    padding: 20px;
+    
+}
+
+/* Header Styling */
+header {
+    background-color: #c7b9fa;
+    color: #454372;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    border-width: 5px;
+    border-color: #2d2159;
+    border-style: dotted;
+    
+}
+
+/* Section Styling */
+section {
+    background: #c7b9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-width: 5px;
+    border-color: #2d2159;
+    border-style: dotted;
+}
+
+/* Headings */
+h1 {
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #c7b9fa;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-top: 10px;
+    color: #2d2159;
+}
+
+h4 {
+    margin-top: 10px;
+    color: #2d2159;
+}
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #c7b9fa;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #2d2159;
+    border-style: dotted;
+    border-width: 5px;
+
+}
+
